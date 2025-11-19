@@ -1,0 +1,39 @@
+body {
+    background-color: white;
+    margin-top: 2rem;
+    font-family: "Fredoka";
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: auto;
+    gap: 2rem;
+    width: fit-content;
+}
+.card {
+    height: 250px;
+    width: 350px;
+    box-shadow: 0 8px 25px rgba(142, 68, 173, 0.4);
+    border-radius: 15px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ff99cc, #d5006d);
+}
+.card img {
+    display: block;
+    margin: 0 auto;
+}
+
+.card:hover {
+    background: linear-gradient(135deg, #ffc1e3, #ff66a3);
+}
+
+h2 {
+    color: white;
+    font-family: "Fredoka";
+    font-size: 18px;
+    text-align: center;
+    margin-top: 25%;
+}
+.card-link {
+    text-decoration: none;
+}

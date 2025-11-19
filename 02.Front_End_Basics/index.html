@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Modulo di Registrazione</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            body {
+                background-color: #e6f2e9;
+                min-height: 100vh;
+                margin: 100px;
+                font-family: "Fredoka", cursive;
+            }
+            .container {
+                display: flex;
+                align-items: flex-start;
+            }
+            input[type="text"],
+            input[type="email"],
+            input[type="password"],
+            input[type="number"],
+            input[type="date"] {
+                font-family: "Fredoka", cursive;
+                width: 80%;
+                padding: 9px;
+                border: 1px solid lightgrey;
+                border-radius: 8px;
+                background-color: #f7fcf9;
+                font-size: 12px;
+            }
+            .form-container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                width: 630px;
+                height: 600px;
+            }
+
+            form {
+                background-color: #5bc180;
+                border-radius: 25px 0 0 25px;
+                width: 100%;
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: stretch;
+                box-sizing: border-box;
+                padding: 40px;
+            }
+
+            label {
+                font-family: "Fredoka", cursive;
+                font-size: 16px;
+            }
+
+            input:focus {
+                outline: none;
+                border-color: #a3d9a5;
+                background-color: #fbfbfb;
+            }
+            input[type="checkbox"],
+            input[type="radio"] {
+                accent-color: #4f8f5d;
+            }
+
+            button {
+                font-family: "Fredoka", cursive;
+                background: linear-gradient(135deg, #4f8f5d, #a3d9a5);
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 8px;
+                font-size: 16px;
+                cursor: pointer;
+            }
+
+            button:hover {
+                background: lightgreen;
+                color: grey;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="form-container">
+                <form onsubmit="alert('Registrazione inviata!')">
+                    <div style="margin-bottom: 10px">
+                        <label>Nome</label><br />
+                        <input type="text" placeholder="Nome" />
+                    </div>
+
+                    <div style="margin-bottom: 10px">
+                        <label>Cognome</label><br />
+                        <input type="text" placeholder="Cognome" />
+                    </div>
+
+                    <div style="margin-bottom: 10px">
+                        <label style="margin-bottom: 5px">Email</label><br />
+                        <input type="email" placeholder="Email" />
+                    </div>
+
+                    <div style="margin-bottom: 10px">
+                        <label>Password</label><br />
+                        <input type="password" placeholder="Password" />
+                    </div>
+
+                    <div style="margin-bottom: 10px">
+                        <label>Data di nascita</label><br />
+                        <input type="date" />
+                    </div>
+
+                    <div style="margin-bottom: 10px">
+                        <label>Telefono</label><br />
+                        <input type="number" placeholder="Telefono" />
+                    </div>
+
+                    <h2 style="font-size: 16px">
+                        Seleziona i tuoi gusti musicali
+                    </h2>
+
+                    <div>
+                        <label
+                            style="display: inline-block; margin-right: 15px"
+                        >
+                            <input type="checkbox" name="musica" value="rock" />
+                            Rock
+                        </label>
+                        <label
+                            style="display: inline-block; margin-right: 15px"
+                        >
+                            <input type="checkbox" name="musica" value="pop" />
+                            Pop
+                        </label>
+                        <label
+                            style="display: inline-block; margin-right: 15px"
+                        >
+                            <input
+                                type="checkbox"
+                                name="musica"
+                                value="hiphop"
+                            />
+                            Hip-Hop
+                        </label>
+                    </div>
+
+                    <div>
+                        <label
+                            style="display: inline-block; margin-right: 15px"
+                        >
+                            <input type="checkbox" name="musica" value="trap" />
+                            Trap
+                        </label>
+                        <label
+                            style="display: inline-block; margin-right: 15px"
+                        >
+                            <input type="checkbox" name="musica" value="jazz" />
+                            Jazz
+                        </label>
+                        <label
+                            style="display: inline-block; margin-right: 15px"
+                        >
+                            <input
+                                type="checkbox"
+                                name="musica"
+                                value="classica"
+                            />
+                            Classica
+                        </label>
+                    </div>
+
+                    <div style="margin-top: 20px">
+                        <button type="submit">INVIA REGISTRAZIONE</button>
+                        <label style="margin-left: 10px">
+                            <input type="radio" name="termini" required />
+                            Accetto i termini e le condizioni
+                        </label>
+                    </div>
+                </form>
+            </div>
+            <div>
+                <img
+                    src="./img/69ee5d3d-5c47-40c4-a6a8-284ca6a2dee0 .png"
+                    alt="immagine musicale"
+                    width="630"
+                    height="600"
+                    style="border-radius: 0 25px 25px 0"
+                />
+            </div>
+        </div>
+    </body>
+</html>

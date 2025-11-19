@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+.main-section {
+    padding: 20px;
+}
+.image-container {
+    height: 500px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+h1 {
+    font-family: "Prata";
+    font-size: 64px;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+h3 {
+    font-family: "Prata";
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+a {
+    font-weight: 600;
+    font-style: italic;
+}
+h6 {
+    font-size: 18px;
+    padding: 22px;
+    margin-bottom: 0px;
+    margin-top: 56px;
+    color: white;
+    border-radius: 6px;
+}
+ul {
+    padding: 0;
+    list-style-type: none;
+}
+
+li {
+    padding: 6px 0 6px 22px;
+    border-bottom: 1px solid #dfdfdf;
+}
+a {
+    text-decoration: none;
+}
+
+a:visited {
+    color: #62762d;
+}
+footer {
+    background-color: black;
+    color: white;
+    padding: 16px;
+    text-align: center;
+}
+footer a:visited {
+    color: white;
+    text-decoration: none;
+}
